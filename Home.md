@@ -1,7 +1,6 @@
 Welcome to the ESP-32-Human-sensor wiki!
 
 ![Screenshot (23)](https://github.com/Nigel-NN/ESP-32-Human-sensor/assets/65123652/e6d39ffd-8f08-4a40-a3db-f20981120a05)
-![Screenshot (24)](https://github.com/Nigel-NN/ESP-32-Human-sensor/assets/65123652/15fc8ca8-c03a-481e-bd61-708471963bf8)
 ![Screenshot (25)](https://github.com/Nigel-NN/ESP-32-Human-sensor/assets/65123652/12c1635d-70aa-464f-9b0b-879b30ca3c84)
 ![Screenshot (26)](https://github.com/Nigel-NN/ESP-32-Human-sensor/assets/65123652/08010778-3531-4584-8e46-1c95a21af13e)
 ![Screenshot (27)](https://github.com/Nigel-NN/ESP-32-Human-sensor/assets/65123652/b2b48a66-064b-44fd-9932-16c9a83fe065)
